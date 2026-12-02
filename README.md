@@ -197,6 +197,7 @@ Build with `ng build` and serve the output from any host. The backend keeps `MUZ
 - [React Image Editor](https://github.com/Muzekit-HQ/muzekit-react-image-editor)
 - [JavaScript Image Editor](https://github.com/Muzekit-HQ/muzekit-javascript-image-editor)
 - [Next.js Image Editor](https://github.com/Muzekit-HQ/muzekit-nextjs-image-editor)
+- [React Video Editor](https://github.com/Muzekit-HQ/muzekit-react-video-editor)
 - [Every Muzekit starter](https://github.com/Muzekit-HQ/muzekit-starters): Vue, Laravel, Rails, Django, Go and more.
 - [Framework guides](https://muzekit.com/docs/examples) in the Muzekit docs.
 

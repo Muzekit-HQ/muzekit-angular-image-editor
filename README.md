@@ -24,7 +24,7 @@ This starter is an Angular 22 app with the [Muzekit](https://muzekit.com) editor
 
 ## Quick start
 
-You need Node.js 20.19 or newer and a Muzekit editor ([sign up](https://muzekit.com/signup)).
+You need Node.js 22.22 or newer and a Muzekit editor ([sign up](https://muzekit.com/signup)).
 
 **1. Copy the starter**
 
